@@ -167,6 +167,7 @@ Leader key: `,`
 | Step over | `F10` |
 | Step into | `F11` |
 | Step out | `F12` |
+| Compile File | `F9` |
 | Toggle DAP UI | `,du` |
 | Evaluate expression | `,de` |
 
