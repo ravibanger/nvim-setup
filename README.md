@@ -54,16 +54,19 @@ source ~/.bashrc
 ```
 For MacOS Arm Silicon you can use the following command:
 
-```curl -LO https://github.com/neovim/neovim/releases/download/nightly/nvim-macos-arm64.tar.gz
+```
+curl -LO https://github.com/neovim/neovim/releases/download/nightly/nvim-macos-arm64.tar.gz
 tar xzf nvim-macos-arm64.tar.gz
 ./nvim-macos-arm64/bin/nvim
 ```
 If it fails to start nvim run:
-```xattr -c ./nvim-macos-arm64/bin/nvim
+```
+xattr -c ./nvim-macos-arm64/bin/nvim
 ```
 
 Once nvim has started run the following command inside nvim
-```:MasonInstall pyright clangd debugpy codelldb
+```
+:MasonInstall pyright clangd debugpy codelldb
 ```
 
 ---
